@@ -1,0 +1,16 @@
+D:\my project\connecting alarm\InternetChecker\obj\Debug\net9.0-windows\InternetChecker.GeneratedMSBuildEditorConfig.editorconfig
+D:\my project\connecting alarm\InternetChecker\obj\Debug\net9.0-windows\InternetChecker.AssemblyInfoInputs.cache
+D:\my project\connecting alarm\InternetChecker\obj\Debug\net9.0-windows\InternetChecker.AssemblyInfo.cs
+D:\my project\connecting alarm\InternetChecker\obj\Debug\net9.0-windows\InternetChecker.csproj.CoreCompileInputs.cache
+D:\my project\connecting alarm\InternetChecker\bin\Debug\net9.0-windows\InternetChecker.exe
+D:\my project\connecting alarm\InternetChecker\bin\Debug\net9.0-windows\InternetChecker.deps.json
+D:\my project\connecting alarm\InternetChecker\bin\Debug\net9.0-windows\InternetChecker.runtimeconfig.json
+D:\my project\connecting alarm\InternetChecker\bin\Debug\net9.0-windows\InternetChecker.dll
+D:\my project\connecting alarm\InternetChecker\bin\Debug\net9.0-windows\InternetChecker.pdb
+D:\my project\connecting alarm\InternetChecker\obj\Debug\net9.0-windows\InternetChecker.dll
+D:\my project\connecting alarm\InternetChecker\obj\Debug\net9.0-windows\refint\InternetChecker.dll
+D:\my project\connecting alarm\InternetChecker\obj\Debug\net9.0-windows\InternetChecker.pdb
+D:\my project\connecting alarm\InternetChecker\obj\Debug\net9.0-windows\InternetChecker.genruntimeconfig.cache
+D:\my project\connecting alarm\InternetChecker\obj\Debug\net9.0-windows\ref\InternetChecker.dll
+D:\my project\connecting alarm\InternetChecker\bin\Debug\net9.0-windows\Sounds\connected.wav
+D:\my project\connecting alarm\InternetChecker\bin\Debug\net9.0-windows\Sounds\disconnected.wav

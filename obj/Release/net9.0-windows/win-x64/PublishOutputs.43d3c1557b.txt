@@ -1,0 +1,4 @@
+D:\my project\connecting alarm\InternetChecker\bin\Release\net9.0-windows\win-x64\publish\InternetChecker.pdb
+D:\my project\connecting alarm\InternetChecker\bin\Release\net9.0-windows\win-x64\publish\Sounds\connected.wav
+D:\my project\connecting alarm\InternetChecker\bin\Release\net9.0-windows\win-x64\publish\Sounds\disconnected.wav
+D:\my project\connecting alarm\InternetChecker\bin\Release\net9.0-windows\win-x64\publish\InternetChecker.exe
