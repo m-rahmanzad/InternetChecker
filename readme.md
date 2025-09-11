@@ -52,9 +52,8 @@ cd InternetChecker
 
 ```
 <ItemGroup>
-  <Content Include="Sounds\*.wav">
-    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-  </Content>
+  <EmbeddedResource Include="Sounds\connected.wav" />
+  <EmbeddedResource Include="Sounds\disconnected.wav" />
 </ItemGroup>
 ```
 
