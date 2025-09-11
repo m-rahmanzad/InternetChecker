@@ -2,6 +2,7 @@ using System;
 using System.Drawing;
 using System.Net.NetworkInformation;
 using System.Media;
+using System.Reflection;
 using System.Windows.Forms;
 
 namespace InternetChecker
@@ -15,7 +16,7 @@ namespace InternetChecker
         public MainForm()
         {
             this.Text = "Internet Checker";
-            this.Size = new Size(300, 150);
+            this.Size = new Size(300, 100);
             this.TopMost = true; // همیشه بالای همه پنجره‌ها
 
             statusLabel = new Label();
@@ -44,9 +45,8 @@ namespace InternetChecker
                 {
                     try
                     {
-                        SoundPlayer player = new SoundPlayer("Sounds/connected.wav");
+                        PlaySound("InternetChecker.Sounds.connected.wav");
 
-                        player.Play();
                     }
                     catch (Exception ex)
                     {
@@ -63,8 +63,7 @@ namespace InternetChecker
                 {
                     try
                     {
-                        SoundPlayer player = new SoundPlayer("Sounds/disconnected.wav");
-                        player.Play();
+                        PlaySound("InternetChecker.Sounds.disconnected.wav");
                     }
                     catch (Exception ex)
                     {
@@ -92,7 +91,20 @@ namespace InternetChecker
                 return false;
             }
         }
-
+        private void PlaySound(string resourceName)
+        {
+            var assembly = Assembly.GetExecutingAssembly();
+            using (Stream? stream = assembly.GetManifestResourceStream(resourceName))
+            {
+                if (stream != null)
+                {
+                    using (SoundPlayer player = new SoundPlayer(stream))
+                    {
+                        player.Play();
+                    }
+                }
+            }
+        }
         [STAThread]
         public static void Main()
         {

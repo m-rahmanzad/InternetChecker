@@ -8,10 +8,9 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
-  <ItemGroup>
-  <Content Include="Sounds\*.wav">
-    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-  </Content>
+<ItemGroup>
+  <EmbeddedResource Include="Sounds\connected.wav" />
+  <EmbeddedResource Include="Sounds\disconnected.wav" />
 </ItemGroup>
 
 </Project>
